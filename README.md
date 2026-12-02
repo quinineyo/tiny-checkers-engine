@@ -1,5 +1,9 @@
 # Tiny checkers engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/quinineyo/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/quinineyo/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A strong 8x8 English draughts (checkers) engine in 4 KB of Python
 (standard library only), written for the make.fun `tiny-checkers-01`
 bounty. It plays the house ladder through the env at
@@ -46,3 +50,7 @@ the 360 s trial clock, slowest single move under 0.5 s.
 ## Run it
 
     MAKEFUN_ENV_URL=http://127.0.0.1:8080 python3 main.py
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=599yd8he&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
